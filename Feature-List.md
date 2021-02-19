@@ -24,8 +24,8 @@
 
 ## Nice to have
 
-## 1. Calendar
+### 1. Calendar
 * View tasks on a calendar
 * CRUD operations visually 
 
-## 2. Comment on tasks
+### 2. Comment on tasks
