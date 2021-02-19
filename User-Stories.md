@@ -20,7 +20,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * No; could be a future feature.
 
 7. Should logging in use session-based or use token-based authentication?
-* Session-based authentifiication. 
+* Session-based authentication. 
 
 8. How long should the user session last?
 *  --- minutes of inactivity or the window is closed.
@@ -78,9 +78,21 @@ As an authorized user I want to be able to create a project that will have a lis
 
 ### User Story 4: Tasks
 1. What are the features of a tasks? 
-* Tasks have a status, name, due date, priority, and an assignee. 
+* Tasks have a status, name, due date, priority, description, and an assignee. 
 
 2. Can tasks be edited or deleted?
 * Tasks can be edited and deleted. 
 
-3. 
+### User Story 5: Profile Page
+1. What is on a profile page?
+* The profile page will have the user's recent projects, tasks due soon, name, email, biography section, profile picture, the ability to create new projects and tasks from the profile page, and the ability to activate dark mode.
+
+2. Can a user edit information on their profile page?
+* Yes the user information is completely customizable.
+
+3. Can a user view another user's profile page?
+* Yes user's can view profile pages that are not their own.
+
+4. Can I delete my profile page?
+* No user's can only edit their profile page.
+
