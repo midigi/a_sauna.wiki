@@ -52,9 +52,35 @@ As an unauthorized user, I want to be able to register as a user for Asuana via 
 7. Do we need a confirmation email?
 * Not for MVP.
 
-8. What routes should we use for sign up?
-* ```/signup```
-
-9. What data do we need to store?
+8. What data do we need to store?
 * First name, last name, email, profile photo, bio and hashed password.
 
+### User Story 3: Projects
+As an authorized user I want to be able to create a project that will have a list of tasks to complete by a certain date and with team members. 
+
+1. Where on the site can I create a project and where will it be visible?
+* The user home page will have a create project button, and they will be visible from the home page. 
+
+2. How many projects can a user have?
+* As many as they want to make. 
+
+3. Can projects be deleted?
+* They can be deleted.
+
+4. Can there be multiple owners of a project?
+* There can only be one. 
+
+5. What features can members of the project access?
+* They can create tasks, set status and set priority of tasks. 
+
+6. What features can the owner access?
+* They can invite members, remove members, in addition to the privilege's of regular members.
+
+### User Story 4: Tasks
+1. What are the features of a tasks? 
+* Tasks have a status, name, due date, priority, and an assignee. 
+
+2. Can tasks be edited or deleted?
+* Tasks can be edited and deleted. 
+
+3. 
