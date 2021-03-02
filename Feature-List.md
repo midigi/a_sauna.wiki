@@ -12,12 +12,20 @@
 * View projects from profile 
 * Assign team members
 
-### 4. Stickers
-* Assign stickers to posts 
-* Linked to a post and user 
-* Once given, it is transferred. 
+### 4. Tasks
+* Assign tasks 
+* Edit due date and title 
+* Update task status and priority 
 
 ### 5. Profile 
 * Upload a profile photo
 * Add a bio
-* Show list of stickers
+* Change name
+
+## Nice to have
+
+## 1. Calendar
+* View tasks on a calendar
+* CRUD operations visually 
+
+## 2. Comment on tasks
